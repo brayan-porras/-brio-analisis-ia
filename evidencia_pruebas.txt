@@ -1,0 +1,9 @@
+test_all_supplied_documents_are_read (test_app.SalesAnalysisTests.test_all_supplied_documents_are_read) ... ok
+test_channel_breakdown_reconciles_to_regional_total (test_app.SalesAnalysisTests.test_channel_breakdown_reconciles_to_regional_total) ... ok
+test_largest_regional_decline_is_calculated_from_sales (test_app.SalesAnalysisTests.test_largest_regional_decline_is_calculated_from_sales) ... ok
+test_quality_issues_are_detected_and_treated (test_app.SalesAnalysisTests.test_quality_issues_are_detected_and_treated) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.100s
+
+OK
